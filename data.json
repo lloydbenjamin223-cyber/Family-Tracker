@@ -2987,6 +2987,15 @@
       "cat": "Wants",
       "amt": 24.36,
       "timestamp": 1795923501427
+    },
+    {
+      "id": "mx1aik0l9knad",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Henly Katers Fun",
+      "cat": "Mckaitli Fun",
+      "amt": 70.65,
+      "timestamp": 1795923555285
     }
   ]
 }
