@@ -3095,6 +3095,24 @@
       "cat": "Wants",
       "amt": 10.82,
       "timestamp": 1795924026799
+    },
+    {
+      "id": "mx1asxqnxam5d",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Baya Bar",
+      "cat": "Wants",
+      "amt": 23.79,
+      "timestamp": 1795924039631
+    },
+    {
+      "id": "mx1atigplhc4o",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Home Depot for Flooring",
+      "cat": "Needs",
+      "amt": 43.9,
+      "timestamp": 1795924066489
     }
   ]
 }
