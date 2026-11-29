@@ -2960,6 +2960,15 @@
       "cat": "Needs",
       "amt": 19.16,
       "timestamp": 1795923389377
+    },
+    {
+      "id": "mx1afyvcyfd6r",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Autozone Tools for Car Repair",
+      "cat": "Needs",
+      "amt": 27.86,
+      "timestamp": 1795923434568
     }
   ]
 }
