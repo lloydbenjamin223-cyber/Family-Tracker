@@ -2924,6 +2924,15 @@
       "cat": "Needs",
       "amt": 40.66,
       "timestamp": 1795923273456
+    },
+    {
+      "id": "mx1ad4dnbmkyr",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Apple",
+      "cat": "Needs",
+      "amt": 7.47,
+      "timestamp": 1795923301739
     }
   ]
 }
