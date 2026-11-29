@@ -3005,6 +3005,15 @@
       "cat": "Wants",
       "amt": 5.34,
       "timestamp": 1795923566718
+    },
+    {
+      "id": "mx1aj3g4j7agh",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Samsclub Groceries",
+      "cat": "Needs",
+      "amt": 34.01,
+      "timestamp": 1795923580468
     }
   ]
 }
