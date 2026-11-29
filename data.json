@@ -3106,15 +3106,6 @@
       "timestamp": 1795924039631
     },
     {
-      "id": "mx1atigplhc4o",
-      "month": "November 2026",
-      "type": "expense",
-      "description": "Home Depot for Flooring",
-      "cat": "Needs",
-      "amt": 43.9,
-      "timestamp": 1795924066489
-    },
-    {
       "id": "mx1b39w60s1fe",
       "month": "November 2026",
       "type": "expense",
@@ -3167,6 +3158,15 @@
       "cat": "Wants",
       "amt": 43.9,
       "timestamp": 1795925126213
+    },
+    {
+      "id": "mx1bkmocmcd0i",
+      "month": "November 2026",
+      "type": "income",
+      "description": "11/16 M",
+      "cat": "Mckaitli Income",
+      "amt": 55,
+      "timestamp": 1795925331660
     }
   ]
 }
