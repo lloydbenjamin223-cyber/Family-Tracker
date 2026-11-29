@@ -3176,6 +3176,15 @@
       "cat": "Mckaitli Income",
       "amt": 65,
       "timestamp": 1795925352910
+    },
+    {
+      "id": "mx1blzvax9bam",
+      "month": "November 2026",
+      "type": "income",
+      "description": "T-11/20",
+      "cat": "Mckaitli Income",
+      "amt": 140,
+      "timestamp": 1795925395414
     }
   ]
 }
