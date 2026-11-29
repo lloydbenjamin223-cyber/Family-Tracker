@@ -2942,6 +2942,15 @@
       "cat": "Needs",
       "amt": 25,
       "timestamp": 1795923311759
+    },
+    {
+      "id": "mx1aeny069p3o",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Tunex Car Registration",
+      "cat": "Needs",
+      "amt": 141.81,
+      "timestamp": 1795923373752
     }
   ]
 }
