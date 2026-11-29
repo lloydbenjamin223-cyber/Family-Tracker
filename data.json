@@ -3050,6 +3050,15 @@
       "cat": "Wants",
       "amt": 29.62,
       "timestamp": 1795923763972
+    },
+    {
+      "id": "mx1apx623kxn2",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Counseling Katers",
+      "cat": "Needs",
+      "amt": 25.01,
+      "timestamp": 1795923898922
     }
   ]
 }
