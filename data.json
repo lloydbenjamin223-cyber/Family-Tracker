@@ -3086,6 +3086,15 @@
       "cat": "Ben Fun",
       "amt": 26.88,
       "timestamp": 1795924010077
+    },
+    {
+      "id": "mx1asnu73h2fy",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Chicfila",
+      "cat": "Wants",
+      "amt": 10.82,
+      "timestamp": 1795924026799
     }
   ]
 }
