@@ -3149,6 +3149,15 @@
       "cat": "Wants",
       "amt": 28.02,
       "timestamp": 1795924629416
+    },
+    {
+      "id": "mx1ba4e28mnza",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Bens Bday Gift",
+      "cat": "Ben Fun",
+      "amt": 77.15,
+      "timestamp": 1795924841402
     }
   ]
 }
