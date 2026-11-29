@@ -3014,6 +3014,15 @@
       "cat": "Needs",
       "amt": 34.01,
       "timestamp": 1795923580468
+    },
+    {
+      "id": "mx1ak5khxkfgt",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Chicfila",
+      "cat": "Wants",
+      "amt": 11.24,
+      "timestamp": 1795923629873
     }
   ]
 }
