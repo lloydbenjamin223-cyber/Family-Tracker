@@ -3158,6 +3158,15 @@
       "cat": "Ben Fun",
       "amt": 77.15,
       "timestamp": 1795924841402
+    },
+    {
+      "id": "mx1bg85h8nzgq",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Home Deport Flooring",
+      "cat": "Wants",
+      "amt": 43.9,
+      "timestamp": 1795925126213
     }
   ]
 }
