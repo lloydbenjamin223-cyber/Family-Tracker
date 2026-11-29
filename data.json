@@ -2969,6 +2969,15 @@
       "cat": "Needs",
       "amt": 27.86,
       "timestamp": 1795923434568
+    },
+    {
+      "id": "mx1agb2ptjhwc",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Big O Tires Alignment for Car Repair",
+      "cat": "Needs",
+      "amt": 107.24,
+      "timestamp": 1795923450385
     }
   ]
 }
