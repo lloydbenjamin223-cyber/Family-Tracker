@@ -3140,6 +3140,15 @@
       "cat": "Mckaitli Fun",
       "amt": 38.6,
       "timestamp": 1795924579031
+    },
+    {
+      "id": "mx1b5ktkdlkgq",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Navys gift for Christmas",
+      "cat": "Wants",
+      "amt": 28.02,
+      "timestamp": 1795924629416
     }
   ]
 }
