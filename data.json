@@ -2951,6 +2951,15 @@
       "cat": "Needs",
       "amt": 141.81,
       "timestamp": 1795923373752
+    },
+    {
+      "id": "mx1af0010dc4p",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Harbor Freight Tools for Car",
+      "cat": "Needs",
+      "amt": 19.16,
+      "timestamp": 1795923389377
     }
   ]
 }
