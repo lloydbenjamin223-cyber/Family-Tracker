@@ -3077,6 +3077,15 @@
       "cat": "Wants",
       "amt": 17.86,
       "timestamp": 1795923934697
+    },
+    {
+      "id": "mx1aqveltzae0",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Bass Pro Shop",
+      "cat": "Wants",
+      "amt": 7.2,
+      "timestamp": 1795923943293
     }
   ]
 }
