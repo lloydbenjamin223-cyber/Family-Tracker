@@ -3122,6 +3122,15 @@
       "cat": "Needs",
       "amt": 110.71,
       "timestamp": 1795924521942
+    },
+    {
+      "id": "mx1b3jki232ea",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Oil for Katers",
+      "cat": "Needs",
+      "amt": 42.79,
+      "timestamp": 1795924534482
     }
   ]
 }
