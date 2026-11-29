@@ -2978,6 +2978,15 @@
       "cat": "Needs",
       "amt": 107.24,
       "timestamp": 1795923450385
+    },
+    {
+      "id": "mx1aggaom8ad6",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Gas",
+      "cat": "Needs",
+      "amt": 30.16,
+      "timestamp": 1795923457152
     }
   ]
 }
