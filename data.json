@@ -3131,6 +3131,15 @@
       "cat": "Needs",
       "amt": 42.79,
       "timestamp": 1795924534482
+    },
+    {
+      "id": "mx1b4hxznkapx",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Shoes for Katers Bday",
+      "cat": "Mckaitli Fun",
+      "amt": 38.6,
+      "timestamp": 1795924579031
     }
   ]
 }
