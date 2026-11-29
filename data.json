@@ -3059,6 +3059,15 @@
       "cat": "Needs",
       "amt": 25.01,
       "timestamp": 1795923898922
+    },
+    {
+      "id": "mx1aq6fjvjzs5",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Smiths Groceries",
+      "cat": "Needs",
+      "amt": 31.59,
+      "timestamp": 1795923910927
     }
   ]
 }
