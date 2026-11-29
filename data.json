@@ -3068,6 +3068,15 @@
       "cat": "Needs",
       "amt": 31.59,
       "timestamp": 1795923910927
+    },
+    {
+      "id": "mx1aqorty34eb",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "In and Out",
+      "cat": "Wants",
+      "amt": 17.86,
+      "timestamp": 1795923934697
     }
   ]
 }
