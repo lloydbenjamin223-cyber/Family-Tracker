@@ -3113,6 +3113,15 @@
       "cat": "Needs",
       "amt": 43.9,
       "timestamp": 1795924066489
+    },
+    {
+      "id": "mx1b39w60s1fe",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Groceries Protein Powder",
+      "cat": "Needs",
+      "amt": 110.71,
+      "timestamp": 1795924521942
     }
   ]
 }
