@@ -3032,6 +3032,15 @@
       "cat": "Wants",
       "amt": 10.93,
       "timestamp": 1795923638273
+    },
+    {
+      "id": "mx1alev9qlexf",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Bens Bday Gift",
+      "cat": "Wants",
+      "amt": 26.88,
+      "timestamp": 1795923688581
     }
   ]
 }
