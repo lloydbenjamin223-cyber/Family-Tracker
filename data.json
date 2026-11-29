@@ -2987,6 +2987,15 @@
       "cat": "Needs",
       "amt": 30.16,
       "timestamp": 1795923457152
+    },
+    {
+      "id": "mx1ahegjqnssz",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "In and Out Food",
+      "cat": "Wants",
+      "amt": 24.36,
+      "timestamp": 1795923501427
     }
   ]
 }
