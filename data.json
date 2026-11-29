@@ -3023,6 +3023,15 @@
       "cat": "Wants",
       "amt": 11.24,
       "timestamp": 1795923629873
+    },
+    {
+      "id": "mx1akc1tq2l22",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Costa Vida",
+      "cat": "Wants",
+      "amt": 10.93,
+      "timestamp": 1795923638273
     }
   ]
 }
