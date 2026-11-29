@@ -3014,15 +3014,6 @@
       "cat": "Needs",
       "amt": 34.01,
       "timestamp": 1795923580468
-    },
-    {
-      "id": "mx1ajn63crww8",
-      "month": "November 2026",
-      "type": "expense",
-      "description": "Costa Vida",
-      "cat": "Ben Fun",
-      "amt": 10.93,
-      "timestamp": 1795923606027
     }
   ]
 }
