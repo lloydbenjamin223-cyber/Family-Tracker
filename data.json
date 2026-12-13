@@ -3455,6 +3455,15 @@
       "cat": "Mckaitli Income",
       "amt": 99,
       "timestamp": 1797146617047
+    },
+    {
+      "id": "mxlipbaerultg",
+      "month": "December 2026",
+      "type": "income",
+      "description": "12.2 M",
+      "cat": "Mckaitli Income",
+      "amt": 45,
+      "timestamp": 1797146631014
     }
   ]
 }
