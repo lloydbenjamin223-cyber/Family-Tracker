@@ -3212,6 +3212,15 @@
       "cat": "Wants",
       "amt": 91.38,
       "timestamp": 1797145445437
+    },
+    {
+      "id": "mxli0e6ee6u8r",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Ben Counseling",
+      "cat": "Needs",
+      "amt": 25,
+      "timestamp": 1797145468358
     }
   ]
 }
