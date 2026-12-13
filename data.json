@@ -3239,6 +3239,15 @@
       "cat": "Wants",
       "amt": 31.43,
       "timestamp": 1797145507936
+    },
+    {
+      "id": "mxli1nk21murn",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Target Katers",
+      "cat": "Mckaitli Fun",
+      "amt": 13.84,
+      "timestamp": 1797145527170
     }
   ]
 }
