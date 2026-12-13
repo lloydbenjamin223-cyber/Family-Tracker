@@ -3482,6 +3482,15 @@
       "cat": "Savings transfer",
       "amt": 1361.07,
       "timestamp": 1797146874649
+    },
+    {
+      "id": "mxlivmofndcqu",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Retirement",
+      "cat": "Retirement",
+      "amt": 272.21,
+      "timestamp": 1797146925711
     }
   ]
 }
