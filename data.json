@@ -3302,6 +3302,15 @@
       "cat": "Mckaitli Fun",
       "amt": 10.54,
       "timestamp": 1797145984032
+    },
+    {
+      "id": "mxlibsxmvpo7d",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Tanner Clinic",
+      "cat": "Needs",
+      "amt": 99.8,
+      "timestamp": 1797146000698
     }
   ]
 }
