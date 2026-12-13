@@ -3401,6 +3401,15 @@
       "cat": "Mckaitli Fun",
       "amt": 30,
       "timestamp": 1797146446382
+    },
+    {
+      "id": "mxlim267vq8le",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Bens Birthday",
+      "cat": "Ben Fun",
+      "amt": 16.08,
+      "timestamp": 1797146479231
     }
   ]
 }
