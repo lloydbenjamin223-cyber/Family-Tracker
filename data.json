@@ -3275,6 +3275,15 @@
       "cat": "Needs",
       "amt": 4.36,
       "timestamp": 1797145864717
+    },
+    {
+      "id": "mxli9d960bq6f",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Maverick GAS",
+      "cat": "Needs",
+      "amt": 54.32,
+      "timestamp": 1797145887066
     }
   ]
 }
