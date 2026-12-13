@@ -3383,6 +3383,15 @@
       "cat": "Salary",
       "amt": 2225.65,
       "timestamp": 1797146265314
+    },
+    {
+      "id": "mxlil4po03vc0",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Flags Christmas Presents",
+      "cat": "Wants",
+      "amt": 52.22,
+      "timestamp": 1797146435868
     }
   ]
 }
