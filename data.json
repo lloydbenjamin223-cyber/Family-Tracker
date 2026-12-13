@@ -3257,6 +3257,15 @@
       "cat": "Ben Fun",
       "amt": 11,
       "timestamp": 1797145569469
+    },
+    {
+      "id": "mxli2rpebqqya",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Disney Plus",
+      "cat": "Wants",
+      "amt": 6.96,
+      "timestamp": 1797145579202
     }
   ]
 }
