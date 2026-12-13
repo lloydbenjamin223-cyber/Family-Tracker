@@ -3356,6 +3356,15 @@
       "cat": "Needs",
       "amt": 106,
       "timestamp": 1797146141186
+    },
+    {
+      "id": "mxlig0u4qkwfy",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Gym",
+      "cat": "Ben Fun",
+      "amt": 10.71,
+      "timestamp": 1797146197564
     }
   ]
 }
