@@ -3203,6 +3203,15 @@
       "cat": "Needs",
       "amt": 74.87,
       "timestamp": 1797145428388
+    },
+    {
+      "id": "mxlhzwhpaqo7y",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Home Depot Flooring 2 boxes",
+      "cat": "Wants",
+      "amt": 91.38,
+      "timestamp": 1797145445437
     }
   ]
 }
