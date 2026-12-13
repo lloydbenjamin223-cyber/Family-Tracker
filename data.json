@@ -3473,6 +3473,15 @@
       "cat": "Mckaitli Income",
       "amt": 92.5,
       "timestamp": 1797146651980
+    },
+    {
+      "id": "mxliuja1qp9k2",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "Savings Deposit",
+      "cat": "Savings transfer",
+      "amt": 1361.07,
+      "timestamp": 1797146874649
     }
   ]
 }
