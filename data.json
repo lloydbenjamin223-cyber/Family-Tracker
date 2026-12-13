@@ -3338,6 +3338,15 @@
       "cat": "Needs",
       "amt": 79.39,
       "timestamp": 1797146045115
+    },
+    {
+      "id": "mxlidtc3yevkx",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Face Wash Katers",
+      "cat": "Needs",
+      "amt": 35.88,
+      "timestamp": 1797146094531
     }
   ]
 }
