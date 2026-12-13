@@ -3194,6 +3194,15 @@
       "cat": "Mckaitli Income",
       "amt": 90,
       "timestamp": 1795925405406
+    },
+    {
+      "id": "mxlhzjc434346",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Sams Club Groceries",
+      "cat": "Needs",
+      "amt": 74.87,
+      "timestamp": 1797145428388
     }
   ]
 }
