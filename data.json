@@ -3248,6 +3248,15 @@
       "cat": "Mckaitli Fun",
       "amt": 13.84,
       "timestamp": 1797145527170
+    },
+    {
+      "id": "mxli2k71ibh81",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Bens Protein Bars Airport",
+      "cat": "Ben Fun",
+      "amt": 11,
+      "timestamp": 1797145569469
     }
   ]
 }
