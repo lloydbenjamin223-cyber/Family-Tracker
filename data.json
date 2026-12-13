@@ -3419,6 +3419,15 @@
       "cat": "Mckaitli Income",
       "amt": 100,
       "timestamp": 1797146527081
+    },
+    {
+      "id": "mxlinabkd38f7",
+      "month": "December 2026",
+      "type": "income",
+      "description": "Tiffany 12.4",
+      "cat": "Mckaitli Income",
+      "amt": 100,
+      "timestamp": 1797146536448
     }
   ]
 }
