@@ -3230,6 +3230,15 @@
       "cat": "Wants",
       "amt": 1.48,
       "timestamp": 1797145483954
+    },
+    {
+      "id": "mxli18ps60n6r",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Apple",
+      "cat": "Wants",
+      "amt": 31.43,
+      "timestamp": 1797145507936
     }
   ]
 }
