@@ -3410,6 +3410,15 @@
       "cat": "Ben Fun",
       "amt": 16.08,
       "timestamp": 1797146479231
+    },
+    {
+      "id": "mxlin33dd45wu",
+      "month": "December 2026",
+      "type": "income",
+      "description": "21/1 Cats",
+      "cat": "Mckaitli Income",
+      "amt": 100,
+      "timestamp": 1797146527081
     }
   ]
 }
