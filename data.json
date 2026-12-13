@@ -3293,6 +3293,15 @@
       "cat": "Needs",
       "amt": 45.95,
       "timestamp": 1797145920466
+    },
+    {
+      "id": "mxlibg2o2ygkl",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Target Katers",
+      "cat": "Mckaitli Fun",
+      "amt": 10.54,
+      "timestamp": 1797145984032
     }
   ]
 }
