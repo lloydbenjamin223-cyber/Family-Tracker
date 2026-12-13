@@ -3311,6 +3311,24 @@
       "cat": "Needs",
       "amt": 99.8,
       "timestamp": 1797146000698
+    },
+    {
+      "id": "mxlic6rwozmsd",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Rheices Gift",
+      "cat": "Wants",
+      "amt": 25,
+      "timestamp": 1797146018636
+    },
+    {
+      "id": "mxlichuukbv9v",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Tanner Clinic",
+      "cat": "Needs",
+      "amt": 151.23,
+      "timestamp": 1797146032998
     }
   ]
 }
