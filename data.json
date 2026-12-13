@@ -3266,6 +3266,15 @@
       "cat": "Wants",
       "amt": 6.96,
       "timestamp": 1797145579202
+    },
+    {
+      "id": "mxli8w0d3oimj",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Ikea dresser",
+      "cat": "Needs",
+      "amt": 4.36,
+      "timestamp": 1797145864717
     }
   ]
 }
