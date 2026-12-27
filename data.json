@@ -3662,6 +3662,15 @@
       "cat": "Needs",
       "amt": 3.4,
       "timestamp": 1798414829883
+    },
+    {
+      "id": "my6hrz5571nhs",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Everbowl",
+      "cat": "Wants",
+      "amt": 26.66,
+      "timestamp": 1798414865321
     }
   ]
 }
