@@ -3716,6 +3716,15 @@
       "cat": "Needs",
       "amt": 500,
       "timestamp": 1798415132127
+    },
+    {
+      "id": "my6i2nsfv588q",
+      "month": "December 2026",
+      "type": "income",
+      "description": "12.19 C",
+      "cat": "Mckaitli Income",
+      "amt": 101.3,
+      "timestamp": 1798415363823
     }
   ]
 }
