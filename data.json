@@ -3608,6 +3608,15 @@
       "cat": "Needs",
       "amt": 59.58,
       "timestamp": 1798414365154
+    },
+    {
+      "id": "my6hkxq9ujk7c",
+      "month": "December 2026",
+      "type": "income",
+      "description": "Home Depot Chase",
+      "cat": "Other",
+      "amt": 54.83,
+      "timestamp": 1798414536897
     }
   ]
 }
