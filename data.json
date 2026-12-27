@@ -3590,6 +3590,15 @@
       "cat": "Needs",
       "amt": 50.15,
       "timestamp": 1798414290937
+    },
+    {
+      "id": "my6hghyxynv8x",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Gift for Ethan and Tash",
+      "cat": "Wants",
+      "amt": 53,
+      "timestamp": 1798414329849
     }
   ]
 }
