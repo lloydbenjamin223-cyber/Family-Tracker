@@ -3680,6 +3680,24 @@
       "cat": "Needs",
       "amt": 4.26,
       "timestamp": 1798415029284
+    },
+    {
+      "id": "my6hvzt2k8qkt",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Smiths Presents",
+      "cat": "Wants",
+      "amt": 40.89,
+      "timestamp": 1798415052806
+    },
+    {
+      "id": "my6hw9bze3692",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Groceries",
+      "cat": "Needs",
+      "amt": 57.76,
+      "timestamp": 1798415065151
     }
   ]
 }
