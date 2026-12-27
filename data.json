@@ -3491,6 +3491,15 @@
       "cat": "Retirement",
       "amt": 272.21,
       "timestamp": 1797146925711
+    },
+    {
+      "id": "my6h8lns59cup",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Dollar Tree",
+      "cat": "Wants",
+      "amt": 11.26,
+      "timestamp": 1798413961384
     }
   ]
 }
