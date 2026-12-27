@@ -3671,6 +3671,15 @@
       "cat": "Wants",
       "amt": 26.66,
       "timestamp": 1798414865321
+    },
+    {
+      "id": "my6hvhnoode00",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Apple",
+      "cat": "Needs",
+      "amt": 4.26,
+      "timestamp": 1798415029284
     }
   ]
 }
