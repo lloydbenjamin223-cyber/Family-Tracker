@@ -3653,6 +3653,15 @@
       "cat": "Ben Fun",
       "amt": 35.93,
       "timestamp": 1798414703631
+    },
+    {
+      "id": "my6hr7srys8tq",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Smiths Groceries",
+      "cat": "Needs",
+      "amt": 3.4,
+      "timestamp": 1798414829883
     }
   ]
 }
