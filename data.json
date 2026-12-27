@@ -3644,6 +3644,15 @@
       "cat": "Needs",
       "amt": 3.21,
       "timestamp": 1798414642357
+    },
+    {
+      "id": "my6hoidr83pdo",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Walmart Pre workout",
+      "cat": "Ben Fun",
+      "amt": 35.93,
+      "timestamp": 1798414703631
     }
   ]
 }
