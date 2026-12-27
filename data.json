@@ -3707,6 +3707,15 @@
       "cat": "Needs",
       "amt": 320,
       "timestamp": 1798415084756
+    },
+    {
+      "id": "my6hxp0f392mh",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Steph Truck",
+      "cat": "Needs",
+      "amt": 500,
+      "timestamp": 1798415132127
     }
   ]
 }
