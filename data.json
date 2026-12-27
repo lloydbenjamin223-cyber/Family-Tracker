@@ -3518,6 +3518,24 @@
       "cat": "Mckaitli Fun",
       "amt": 30,
       "timestamp": 1798414176477
+    },
+    {
+      "id": "my6hdkemtaydq",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Tanning Drops",
+      "cat": "Wants",
+      "amt": 34.32,
+      "timestamp": 1798414193038
+    },
+    {
+      "id": "my6he31eukdzz",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Little America Parking",
+      "cat": "Wants",
+      "amt": 9,
+      "timestamp": 1798414217186
     }
   ]
 }
