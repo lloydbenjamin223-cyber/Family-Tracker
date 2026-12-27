@@ -3743,6 +3743,15 @@
       "cat": "Mckaitli Income",
       "amt": 100,
       "timestamp": 1798415692722
+    },
+    {
+      "id": "my6if5bcgukag",
+      "month": "November 2026",
+      "type": "expense",
+      "description": "rent",
+      "cat": "Needs",
+      "amt": 320,
+      "timestamp": 1798415946408
     }
   ]
 }
