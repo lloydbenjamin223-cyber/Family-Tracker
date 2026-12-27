@@ -3545,6 +3545,15 @@
       "cat": "Needs",
       "amt": 128.63,
       "timestamp": 1798414237344
+    },
+    {
+      "id": "my6her4z744ke",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Car Wash",
+      "cat": "Wants",
+      "amt": 10,
+      "timestamp": 1798414248420
     }
   ]
 }
