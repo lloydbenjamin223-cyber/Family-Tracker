@@ -3617,6 +3617,15 @@
       "cat": "Other",
       "amt": 54.83,
       "timestamp": 1798414536897
+    },
+    {
+      "id": "my6hlfo7gfd5c",
+      "month": "December 2026",
+      "type": "income",
+      "description": "Home Depot Apple",
+      "cat": "Other",
+      "amt": 45.69,
+      "timestamp": 1798414560151
     }
   ]
 }
