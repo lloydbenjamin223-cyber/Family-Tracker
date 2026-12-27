@@ -3572,6 +3572,15 @@
       "cat": "Wants",
       "amt": 34.65,
       "timestamp": 1798414272286
+    },
+    {
+      "id": "my6hfgsu8f41h",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Tucanos",
+      "cat": "Wants",
+      "amt": 80,
+      "timestamp": 1798414281678
     }
   ]
 }
