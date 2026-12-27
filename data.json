@@ -3509,6 +3509,15 @@
       "cat": "Wants",
       "amt": 42.79,
       "timestamp": 1798414164094
+    },
+    {
+      "id": "my6hd7mlf0rax",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Katers Nails",
+      "cat": "Mckaitli Fun",
+      "amt": 30,
+      "timestamp": 1798414176477
     }
   ]
 }
