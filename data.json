@@ -3500,15 +3500,6 @@
       "cat": "Wants",
       "amt": 11.26,
       "timestamp": 1798413961384
-    },
-    {
-      "id": "my6h9ycoei5d4",
-      "month": "December 2026",
-      "type": "expense",
-      "description": "Amazon Oil",
-      "cat": "Needs",
-      "amt": 42.79,
-      "timestamp": 1798414024488
     }
   ]
 }
