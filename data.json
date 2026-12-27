@@ -3581,6 +3581,15 @@
       "cat": "Wants",
       "amt": 80,
       "timestamp": 1798414281678
+    },
+    {
+      "id": "my6hfny1sf1ym",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Gas",
+      "cat": "Needs",
+      "amt": 50.15,
+      "timestamp": 1798414290937
     }
   ]
 }
