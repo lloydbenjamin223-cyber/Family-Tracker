@@ -3626,6 +3626,15 @@
       "cat": "Other",
       "amt": 45.69,
       "timestamp": 1798414560151
+    },
+    {
+      "id": "my6hmvf6zd3j1",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Austins Gift",
+      "cat": "Wants",
+      "amt": 9.82,
+      "timestamp": 1798414627218
     }
   ]
 }
