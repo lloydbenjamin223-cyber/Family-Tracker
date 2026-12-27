@@ -3734,6 +3734,15 @@
       "cat": "Mckaitli Income",
       "amt": 100,
       "timestamp": 1798415390440
+    },
+    {
+      "id": "my6i9pkiytvy1",
+      "month": "December 2026",
+      "type": "income",
+      "description": "12. Tif",
+      "cat": "Mckaitli Income",
+      "amt": 100,
+      "timestamp": 1798415692722
     }
   ]
 }
