@@ -3563,6 +3563,15 @@
       "cat": "Needs",
       "amt": 25.01,
       "timestamp": 1798414259840
+    },
+    {
+      "id": "my6hf9jyvb6ov",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Roosters",
+      "cat": "Wants",
+      "amt": 34.65,
+      "timestamp": 1798414272286
     }
   ]
 }
