@@ -3725,6 +3725,15 @@
       "cat": "Mckaitli Income",
       "amt": 101.3,
       "timestamp": 1798415363823
+    },
+    {
+      "id": "my6i38bsbtfed",
+      "month": "December 2026",
+      "type": "income",
+      "description": "12.14 Gma",
+      "cat": "Mckaitli Income",
+      "amt": 100,
+      "timestamp": 1798415390440
     }
   ]
 }
