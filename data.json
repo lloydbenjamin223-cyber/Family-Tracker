@@ -3500,6 +3500,15 @@
       "cat": "Wants",
       "amt": 11.26,
       "timestamp": 1798413961384
+    },
+    {
+      "id": "my6hcy2mfh4er",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Katers Oil",
+      "cat": "Wants",
+      "amt": 42.79,
+      "timestamp": 1798414164094
     }
   ]
 }
