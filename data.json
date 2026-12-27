@@ -3536,6 +3536,15 @@
       "cat": "Wants",
       "amt": 9,
       "timestamp": 1798414217186
+    },
+    {
+      "id": "my6heilcegjn4",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Smiths Groceries",
+      "cat": "Needs",
+      "amt": 128.63,
+      "timestamp": 1798414237344
     }
   ]
 }
