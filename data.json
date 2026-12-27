@@ -3554,6 +3554,15 @@
       "cat": "Wants",
       "amt": 10,
       "timestamp": 1798414248420
+    },
+    {
+      "id": "my6hezy8xlxsf",
+      "month": "December 2026",
+      "type": "expense",
+      "description": "Counseling Katers",
+      "cat": "Needs",
+      "amt": 25.01,
+      "timestamp": 1798414259840
     }
   ]
 }
